@@ -1,0 +1,26 @@
+
+<div>
+  <!-- <h2>Employees</h2> -->
+<table class="table table-bordered table-info">
+  <thead>
+    <tr class="table-dark">
+      <th>Name</th>
+      <th>Description</th>
+      
+     
+    </tr>
+  </thead>
+  <tbody>
+    @for (skill of skillsList; track skillsList) {
+    <tr>
+      <td>{{ skill.name }}</td>
+      <td>{{ skill.description }}</td>
+
+        <!-- <td class="text-center bg-info-subtle">
+        <button class="btn btn-danger" (click)="onDelete(skill.id)" >Delete</button>
+      </td> -->
+    </tr>
+  }
+  </tbody>
+</table>
+</div>

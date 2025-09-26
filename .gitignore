@@ -1,0 +1,54 @@
+# ====================
+# Backend - ASP.NET / Rider
+# ====================
+
+# Rider project files
+.idea/
+*.sln.iml
+*.ipr
+*.iws
+
+# Build outputs
+bin/
+obj/
+*.user
+*.userosscache
+*.suo
+*.cache
+*.log
+
+# Visual Studio folders
+.vs/
+
+# ASP.NET specific
+appsettings*.json
+*.db
+*.DS_Store
+
+# ====================
+# Frontend - Angular / Node.js
+# ====================
+
+# Node modules
+Frontend/node_modules/
+
+# Angular build outputs
+Frontend/dist/
+Frontend/out-tsc/
+
+# Environment files
+Frontend/src/environments/*.ts
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+

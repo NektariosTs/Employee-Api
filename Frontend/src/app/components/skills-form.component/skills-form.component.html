@@ -1,0 +1,22 @@
+<div class="container mt-4">
+  <div class="card shadow-sm">
+    <div class="card-body">
+      <h2 class="card-title mb-4">Add Skill</h2>
+
+      <form [formGroup]="skillForm" (ngSubmit)="onSubmit()">
+
+        <div class="mb-3">
+          <label class="form-label">Skill Name</label>
+          <input type="text" class="form-control" formControlName="name">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Description</label>
+          <input type="text" class="form-control" formControlName="description">
+        </div>
+
+        <button type="submit" class="btn btn-success" [disabled]="skillForm.invalid">Add Skill</button>
+      </form>
+    </div>
+  </div>
+</div>
